@@ -1,6 +1,6 @@
 # Hi, I'm Nunzio 👋
 
-Computer Science master's student 🇮🇹 interested in **cloud computing**, **HPC**, distributed systems.
+Computer Science master's student at University of Salerno 🇮🇹. Interested in **cloud computing**, **HPC**, distributed systems.
 
 - 🔭 I'm currently working on **[krABMaga](https://github.com/krABMaga/krABMaga)**
 - 🌱 I'm currently learning **Rust** 🦀
