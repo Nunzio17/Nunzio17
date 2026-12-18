@@ -4,7 +4,7 @@ Computer Science master's student at University of Salerno 🇮🇹. Interested 
 
 - 🔭 I'm currently working on **[krABMaga](https://github.com/krABMaga/krABMaga)**
 - 🌱 I'm currently learning **Rust** 🦀
-- 📫 How to reach me: [LinkedIn][https://linkedin.com/in/...](https://www.linkedin.com/in/nunzio-avino-8064963b1) · nunzioavino64@gmail.com.com
+- 📫 How to reach me: [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nunzio-avino-8064963b1) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nunzioavino64@gmail.com)
 
 ### 🛠️ Tech Stack
 
@@ -30,7 +30,6 @@ Computer Science master's student at University of Salerno 🇮🇹. Interested 
 ### 📊 GitHub Stats
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nunzio17&show_icons=true&theme=tokyonight" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nunzio17&layout=compact&langs_count=8&theme=tokyonight" />
 </p>
 
 <img src="https://streak-stats.demolab.com?user=Nunzio17&theme=tokyonight" />
