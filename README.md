@@ -4,7 +4,7 @@ Computer Science master's student at University of Salerno 🇮🇹. Interested 
 
 - 🔭 I'm currently working on **[krABMaga](https://github.com/krABMaga/krABMaga)**
 - 🌱 I'm currently learning **Rust** 🦀
-- 📫 How to reach me: [LinkedIn]([https://linkedin.com/in/...](https://www.linkedin.com/in/nunzio-avino-8064963b1)) · nunzioavino64@gmail.com.com
+- 📫 How to reach me: [LinkedIn][https://linkedin.com/in/...](https://www.linkedin.com/in/nunzio-avino-8064963b1) · nunzioavino64@gmail.com.com
 
 ### 🛠️ Tech Stack
 
